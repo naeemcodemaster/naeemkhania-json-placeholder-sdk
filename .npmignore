@@ -1,0 +1,11 @@
+src/
+.git/
+.gitignore
+node_modules/
+tsconfig.json
+.DS_Store
+*.md
+Notes.md
+.prettierrc
+.eslintrc*
+*.log
